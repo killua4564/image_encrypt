@@ -1,0 +1,25 @@
+[project]
+name = "image-encrypt"
+version = "0.1.0"
+description = "多秘密影像分享技術的影像加解密實作"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy (>=2.4.6,<3.0.0)",
+    "pillow (>=12.2.0,<13.0.0)",
+]
+
+[tool.poetry]
+package-mode = false
+
+[tool.poetry.group.dev.dependencies]
+ruff = "^0.15.18"
+
+[tool.ruff]
+line-length = 128
+
+[tool.ruff.lint]
+select = ["E", "F", "B", "I", "UP"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["image_encrypt"]

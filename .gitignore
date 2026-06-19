@@ -216,3 +216,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project Settings
+*.pdf
+.DS_Store
+decrypt/*.png
+encrypt/*.png
